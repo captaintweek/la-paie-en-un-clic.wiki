@@ -18,3 +18,9 @@ pousser les changements effectués en local vers github :
 
 git add en-tete/menu.html
 
+Ajouter un fichier ou dossier à l'index : 
+
+git add
+
+forcer l'ajout à l'index d'un dossier vide : echo. > en-tete/.gitkeep
+puis : git add en-tete/.gitkeep
