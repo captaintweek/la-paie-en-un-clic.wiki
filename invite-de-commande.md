@@ -9,3 +9,8 @@ git push origin --delete NOMBRANCHE
 pousser les changements effectués sur github en local : 
 
 git pull origin main
+
+vérifier la synchronisation : 
+
+git status
+
