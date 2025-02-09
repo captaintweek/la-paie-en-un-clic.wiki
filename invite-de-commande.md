@@ -6,6 +6,6 @@ supprimer uen branche sur github  :
 
 git push origin --delete NOMBRANCHE
 
-pousser les chagement effectués sur github en local : 
+pousser les changements effectués sur github en local : 
 
 git pull origin main
