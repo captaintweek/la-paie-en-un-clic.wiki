@@ -1,0 +1,7 @@
+<div id="menu-container"></div>
+
+<script>
+    fetch("en-tete/menu.html")
+    .then(response => response.text())
+    .then(data => document.getElementById("menu-container").innerHTML = data);
+</script>
