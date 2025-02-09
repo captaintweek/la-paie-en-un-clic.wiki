@@ -14,3 +14,7 @@ vérifier la synchronisation :
 
 git status
 
+pousser les changements effectués en local vers github : 
+
+git add en-tete/menu.html
+
