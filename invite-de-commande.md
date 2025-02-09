@@ -1,0 +1,11 @@
+Chemin d'accès vers le répertoire du site : 
+
+cd C:\Users\ydela\Documents\ADMINISTRATIF\ORDINATEUR\Site web-mesinfospaie V2
+
+supprimer uen branche sur github  : 
+
+git push origin --delete NOMBRANCHE
+
+pousser les chagement effectués sur github en local : 
+
+git pull origin main
